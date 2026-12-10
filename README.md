@@ -26,6 +26,8 @@ I turn business problems into testable software, measurable improvements and evi
 
 ## Selected work
 
+- [Designing Skin Under Moving Light](./developer-journal/designing-skin-under-moving-light.md) — a controlled 3D material comparison and what it taught us about character design.
+
 - [AI integration and agent evaluation](./CASE-STUDIES.md#1-enterprise-ai-integration) — distinguish verified automation from untested autonomy.
 - [Cloud and release assurance](./CASE-STUDIES.md#3-cloud-infrastructure-and-security) — reproducibility, preservation and disclosure controls.
 - [Data and interactive commerce](./CASE-STUDIES.md#4-data-analytics-and-business-intelligence) — compare experiences with measured baselines.

@@ -6,6 +6,8 @@ Every experiment has a scoreboard. This journal examines what the numbers mean, 
 
 ## Dispatches
 
+- [December 10 — Designing Skin Under Moving Light](designing-skin-under-moving-light.md)
+
 - [December 9 — 2,000 Agents Later: Who Checks the Scorekeeper?](2026-12-09.md)
 
 ## Study calendar
