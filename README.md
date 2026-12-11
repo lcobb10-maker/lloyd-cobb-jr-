@@ -33,11 +33,11 @@ I turn business problems into testable software, measurable improvements and evi
 - [Data and interactive commerce](./CASE-STUDIES.md#4-data-analytics-and-business-intelligence) — compare experiences with measured baselines.
 - [Python evidence lab](./examples/test_reconciliation.py) — a small, synthetic reconciliation example with executable tests, not product source.
 
-## Universe City — 1,000 company design studies
+## Universe City: 3D storefront design system
 
-[Open the interactive company directory](https://responses-determination-den-drink.trycloudflare.com/) | [All 1,000 individual demo addresses and rival targets](https://responses-determination-den-drink.trycloudflare.com/manifest) | [Automated test evidence](https://responses-determination-den-drink.trycloudflare.com/proof)
+I built a reusable system for interactive 3D storefronts. To test it at scale, I generated 1,000 fictional variations, checked that all 1,000 routes responded in staging, and spot-checked 10 in a browser.
 
-A synthetic experimental portfolio: ten industries, ten design languages and ten prompt interventions. Every address is a parameterized study with shared 3D assembly, press-and-hold inspection, guest conversation and a scenario tool. All 1,000 routes responded successfully in an automated staging check. Ten browser samples, public touch emulation, a local-model response, two-session movement and chat, and guest rating submission were also tested. These are self-tests, not independent certification. Commercial functionality, physical-device verification, independent visual ranking and live game integration are not established. The link is a temporary research endpoint; availability is not guaranteed. No private implementation source or real customer records are published in this repository.
+This was an engineering study, not client work or a production rollout. The product and its implementation are private.
 
 ## Communication
 
