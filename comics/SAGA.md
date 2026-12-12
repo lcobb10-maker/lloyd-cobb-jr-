@@ -1,4 +1,6 @@
-# THE DAILY DEADLOCK
+# Ittoldem
+
+*Chunwu News*
 ## A city. A swarm. A thousand things that can go wrong.
 
 A fictional office builds a digital city. Its greatest enemy is not a villain. It is a bottleneck.
@@ -32,3 +34,6 @@ The fictional office had a city to build. The boss bought hats. The clerk bought
 - City series: A CITY IS NOT A SCREENSHOT.
 
 All scenes are fictional. Product history inspires the themes; private implementation details are deliberately omitted.
+
+## Technical dialogue mandate
+Personify software components, not generic office workers. Let the swarm, pool, queue and verifier dispute actual telemetry in rhythmic dialogue. Distinguish measured failure, observed slowdown and untested root-cause hypothesis. No invented incidents or private implementation details. Retrospectives cite dated public evidence; new findings require approved measurements.
