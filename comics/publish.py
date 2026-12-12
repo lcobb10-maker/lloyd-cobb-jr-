@@ -18,7 +18,10 @@ def render(day):
     return f"# THE DAILY DEADLOCK\\n".replace("\\n","\n")+f"*{day} — {title}*\n\n**Panel I — Office disaster**\n\n"+a.replace("\n","  \n")+"\n\n**Panel II — Engineering desk**\n\n"+b.replace("\n","  \n")+f"\n\n**Engineering note:** {note}\n\nFictional editorial strip; no new experimental results claimed. Rotating seven-strip collection.\n"
 def main():
     p=argparse.ArgumentParser();p.add_argument("--date",default=datetime.now(timezone.utc).date().isoformat());p.add_argument("--output",type=Path,default=Path("comics"));a=p.parse_args()
-    day=date.fromisoformat(a.date); content=render(day);a.output.mkdir(parents=True,exist_ok=True)
+    day=date.fromisoformat(a.date); content=render(day) if day>=date(2026,12,13) else '';a.output.mkdir(parents=True,exist_ok=True)
+    from artwork import publish
+    ascii_art=publish(day,a.output)
+    content+=f'\n![Daily comic]({day}.svg)\n\n```text\n{ascii_art}\n```\n'
     target=a.output/f"{day}.md"
     try:
         with target.open("x",encoding="utf-8") as f:f.write(content)
