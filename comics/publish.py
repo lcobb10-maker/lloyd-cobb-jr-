@@ -20,7 +20,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--date",default=datetime.now(timezone.utc).date().isoformat());p.add_argument("--output",type=Path,default=Path("comics"));a=p.parse_args()
     day=date.fromisoformat(a.date); content=render(day) if day>=date(2026,12,13) else '';a.output.mkdir(parents=True,exist_ok=True)
     from artwork import publish
-    ascii_art=publish(day,a.output)
+    ascii_art=publish(day,a.output,article=content)
     from artwork import artwork
     import json
     evidence=a.output/'benchmarks'/f'{day}.json'
