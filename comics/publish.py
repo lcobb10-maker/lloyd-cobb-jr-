@@ -21,7 +21,19 @@ def main():
     day=date.fromisoformat(a.date); content=render(day) if day>=date(2026,12,13) else '';a.output.mkdir(parents=True,exist_ok=True)
     from artwork import publish
     ascii_art=publish(day,a.output)
-    content+=f'\n![Daily comic]({day}.svg)\n\n```text\n{ascii_art}\n```\n'
+    from artwork import artwork
+    import json
+    evidence=a.output/'benchmarks'/f'{day}.json'
+    lead='No new approved public benchmark is available. This edition is an engineering lesson, not an experimental finding.'
+    record='No new measurement; fictional editorial and generalized engineering principle.'
+    if evidence.exists():
+        rows=json.loads(evidence.read_text())['workers']
+        values=', '.join(f"{r['slots']} slots: {r['tasks_per_second']:.2f} tasks/s" for r in rows)
+        lead='Public fixture throughput: '+values+'. These are fixture results, not production capacity.'
+        record=f'{day}; {values}; public fixture scope; independent production qualification not established. [Dataset](benchmarks/{day}.json).'
+    lines=content.splitlines()
+    if len(lines)>=2: content='\n'.join(lines[:2])+f'\n\n**The lead.** {lead}\n\n**Fictional strip**\n'+'\n'.join(lines[2:])
+    content+=f'\n![Daily comic]({day}.svg)\n\n```text\n{ascii_art}\n```\n\n**Engineering record:** {record}\n'
     target=a.output/f"{day}.md"
     try:
         with target.open("x",encoding="utf-8") as f:f.write(content)
