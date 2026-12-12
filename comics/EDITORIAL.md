@@ -1,5 +1,28 @@
-# The Daily Deadlock — editorial brief
+# THE DAILY DEADLOCK — editorial constitution
 
-Write original vintage newspaper office satire in rhyming couplets. Use exaggerated fictional clerks, managers and engineers, escalating from ordinary workflow to absurd piles of paperwork, exhausted workers and an architectural resolution. Use black ink, crosshatching, expressive faces, cream newsprint and four sequential panels if illustrated. Do not imitate a named artist. Each dated Markdown or SVG entry must distinguish fictional scenes, hypotheses and measured results. Publish only approved public evidence; never expose credentials, private infrastructure or personal records. Avoid invented benchmark numbers. Recurring cast: Mr. Backlog, Boss Bottleneck, Cobb, Professor Queue, Inspector WATCHTOWER, Miss Glyph and Uncle postGrr.
+**We make the workers rhyme, but we measure every time.**
 
-The initial publisher rotates seven prewritten strips; it does not autonomously research or generate new art. GitHub Actions schedules at 13:17 UTC. Manual dispatch is available.
+## House cadence
+Lead with the most important verified finding, its scope and why it matters. Then explain the conflict in short, punchy sentences. Use inverted-pyramid reporting: finding, consequence, context, mechanism, next question. Separate the fictional strip from the factual lead. Use rhythmic couplets and escalating office disasters. End with a crisp engineering record: date, measurement, units, workload, scope, limitations and public source. Never turn a hypothesis into a result. No fresh measurement means explicitly label the issue a retrospective or unmeasured lesson.
+
+## Saga
+Season 1 — The City That Would Not Load: world building, spatial navigation, mobile interaction, visual fidelity.
+Season 2 — The House of a Thousand Workers: agents, queues, bottlenecks, feedback and resource regulation.
+Season 3 — The Trial of the Watchman: authorization, leases, evidence, independent verification and recovery.
+Season 4 — The Museum of Mistakes: regression, memory, learning and scientific method.
+Season 5 — The Walkable Internet: commerce, accessibility, persistent worlds and human experience.
+These are editorial themes, not claims that features shipped.
+
+## Cast and merchandise
+Boss Bottleneck: the manager who adds workers instead of capacity.
+Mr. Backlog: the clerk buried under tickets.
+Professor Queue: the architect who separates arrivals from execution.
+Inspector Watchman: the skeptical independent examiner.
+The Swarm: a chorus of ambitious workers.
+Original recurring silhouettes, ink hatching, cream newsprint, bold mastheads, short quotable couplets. Design each strip so a panel, slogan or character can stand alone on a shirt, poster or sticker. Merchandise concepts are not claims of trademark clearance or sales.
+
+## Public boundary
+Only publish explicitly approved public measurements and generalized engineering principles. Never ingest private conversations, source trees, server paths, credentials, customer data, internal architecture diagrams, proprietary algorithms or unreleased product details into the public workflow. Public fixture data is not production performance. No automatic export from private systems. If evidence is absent, label it absent. Do not imply historical recollections are verified records.
+
+## Publishing
+Dated Markdown with linked SVG and ASCII. Preserve editions; corrections must be labeled. GitHub Actions runs daily at 13:17 UTC. The current generator is template-based; editorial standards apply to all future scripts and human submissions.
