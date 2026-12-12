@@ -37,8 +37,11 @@ def artwork(day, root):
     svg.append('<text x="400" y="425" text-anchor="middle" font-size="12">Fictional scene • Public fixture data only • Not production qualification</text></g></svg>')
     return "\n".join(ascii_lines), "".join(svg)
 
-def publish(day,root):
+def publish(day,root,article=''):
     root=Path(root); ascii_art,svg=artwork(day,root)
+    from block_headers import banner
+    title=next((line.strip('* ') for line in article.splitlines() if line.startswith('*Chunwu News')),str(day))
+    ascii_art=banner(title,article)+'\n'+ascii_art
     for suffix,body in (("svg",svg),("ascii.txt",ascii_art+"\n")):
         p=root/f"{day}.{suffix}"
         try:
