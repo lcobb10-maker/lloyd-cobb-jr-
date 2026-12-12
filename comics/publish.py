@@ -3,7 +3,7 @@ from datetime import date, datetime, timezone
 import argparse
 
 STRIPS = [
-("The Database That Wanted a Vacation", "The clerk stamped forms till the ink ran dry,\nFour workers queued and wondered why.", "A shorter transaction may lighten the load;\nBut measure the traffic before changing code.", "Database contention is a hypothesis, not a measured finding."),
+("The Queue Under Fire", "SWARM: Four slots! Why is throughput nearly flat?\nPOOL: Two gave 47.87; four gave 49.32. Explain that.", "SQLITE: You suspect my writes, but where is your trace?\nWATCHMAN: Profile the locks before assigning blame in this race.", "Retrospective: December 12 public fixture measured diminishing returns. SQLite contention remains an untested hypothesis. [Public evidence](benchmarks/2026-12-12.json)."),
 ("The Phantom Lease", "A ghost brought a ticket from years long gone,\nThe clock cried foul as the clerk looked on.", "Check time and ownership before you proceed;\nA signature alone is not all that you need.", "Lease expiration and authoritative ownership are separate checks."),
 ("The Receipt Parade", "The boss waved hashes and called it a win,\nThe watchman asked what was written within.", "A digest can show if the record was bent;\nIt cannot alone prove the work was well spent.", "Receipt integrity is not independent correctness."),
 ("The Retry Riot", "The phones rang twice, then a thousand more,\nThe clerk put a queue beside the door.", "Back off with jitter when workers are tight;\nDon't turn a delay into an all-night fight.", "Backpressure is a design principle, not a new benchmark."),
@@ -15,7 +15,7 @@ def render(day):
     offset=(day-date(2026,12,13)).days
     if offset < 0: raise ValueError("Daily series begins 2026-12-13")
     title,a,b,note=STRIPS[offset%len(STRIPS)]
-    return f"# THE DAILY DEADLOCK\\n".replace("\\n","\n")+f"*{day} — {title}*\n\n**Panel I — Office disaster**\n\n"+a.replace("\n","  \n")+"\n\n**Panel II — Engineering desk**\n\n"+b.replace("\n","  \n")+f"\n\n**Engineering note:** {note}\n\nFictional editorial strip; no new experimental results claimed. Rotating seven-strip collection.\n"
+    return f"# Ittoldem\\n".replace("\\n","\n")+f"*Chunwu News | {day} — {title}*\n\n**Panel I — Office disaster**\n\n"+a.replace("\n","  \n")+"\n\n**Panel II — Engineering desk**\n\n"+b.replace("\n","  \n")+f"\n\n**Engineering note:** {note}\n\nFictional editorial strip; no new experimental results claimed. Rotating seven-strip collection.\n"
 def main():
     p=argparse.ArgumentParser();p.add_argument("--date",default=datetime.now(timezone.utc).date().isoformat());p.add_argument("--output",type=Path,default=Path("comics"));a=p.parse_args()
     day=date.fromisoformat(a.date); content=render(day) if day>=date(2026,12,13) else '';a.output.mkdir(parents=True,exist_ok=True)
