@@ -1,0 +1,26 @@
+from pathlib import Path
+from datetime import date, datetime, timezone
+import argparse
+
+STRIPS = [
+("The Database That Wanted a Vacation", "The clerk stamped forms till the ink ran dry,\nFour workers queued and wondered why.", "A shorter transaction may lighten the load;\nBut measure the traffic before changing code.", "Database contention is a hypothesis, not a measured finding."),
+("The Phantom Lease", "A ghost brought a ticket from years long gone,\nThe clock cried foul as the clerk looked on.", "Check time and ownership before you proceed;\nA signature alone is not all that you need.", "Lease expiration and authoritative ownership are separate checks."),
+("The Receipt Parade", "The boss waved hashes and called it a win,\nThe watchman asked what was written within.", "A digest can show if the record was bent;\nIt cannot alone prove the work was well spent.", "Receipt integrity is not independent correctness."),
+("The Retry Riot", "The phones rang twice, then a thousand more,\nThe clerk put a queue beside the door.", "Back off with jitter when workers are tight;\nDon't turn a delay into an all-night fight.", "Backpressure is a design principle, not a new benchmark."),
+("The Missing Stair", "The foreman ordered the roof installed,\nThe builder stared at the missing wall.", "Check every dependency before you begin;\nA blocked foundation is no place to win.", "Missing prerequisites should fail closed."),
+("The Sleeping Worker", "A worker fell asleep with a ticket in hand,\nThe office froze at the foreman's command.", "Fence stale claims and recover with care;\nDon't let two workers own the same chair.", "Crash recovery remains a qualification target."),
+("The Swarm Convention", "Three thousand hats filled the meeting hall,\nBut four little desks could not seat them all.", "Keep identities ready and execution small;\nMeasure the throughput before scaling all.", "Registered agents are not simultaneous execution processes."),
+]
+def render(day):
+    offset=(day-date(2026,12,13)).days
+    if offset < 0: raise ValueError("Daily series begins 2026-12-13")
+    title,a,b,note=STRIPS[offset%len(STRIPS)]
+    return f"# THE DAILY DEADLOCK\\n".replace("\\n","\n")+f"*{day} — {title}*\n\n**Panel I — Office disaster**\n\n"+a.replace("\n","  \n")+"\n\n**Panel II — Engineering desk**\n\n"+b.replace("\n","  \n")+f"\n\n**Engineering note:** {note}\n\nFictional editorial strip; no new experimental results claimed. Rotating seven-strip collection.\n"
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--date",default=datetime.now(timezone.utc).date().isoformat());p.add_argument("--output",type=Path,default=Path("comics"));a=p.parse_args()
+    day=date.fromisoformat(a.date); content=render(day);a.output.mkdir(parents=True,exist_ok=True)
+    target=a.output/f"{day}.md"
+    try:
+        with target.open("x",encoding="utf-8") as f:f.write(content)
+    except FileExistsError: print("Already published:",target)
+if __name__=="__main__":main()
