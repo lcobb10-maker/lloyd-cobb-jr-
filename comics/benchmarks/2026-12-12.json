@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "scope": "public-fixture",
+  "workers": [
+    {
+      "slots": 1,
+      "tasks_per_second": 25.92
+    },
+    {
+      "slots": 2,
+      "tasks_per_second": 47.87
+    },
+    {
+      "slots": 4,
+      "tasks_per_second": 49.32
+    }
+  ]
+}
