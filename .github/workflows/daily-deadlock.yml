@@ -1,4 +1,4 @@
-name: The Daily Deadlock
+name: Ittoldem
 on:
   schedule:
     - cron: '17 13 * * *'
