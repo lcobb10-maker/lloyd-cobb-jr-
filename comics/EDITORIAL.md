@@ -1,4 +1,6 @@
-# THE DAILY DEADLOCK — editorial constitution
+# Ittoldem — editorial constitution
+
+*Chunwu News*
 
 **We make the workers rhyme, but we measure every time.**
 
@@ -26,3 +28,6 @@ Only publish explicitly approved public measurements and generalized engineering
 
 ## Publishing
 Dated Markdown with linked SVG and ASCII. Preserve editions; corrections must be labeled. GitHub Actions runs daily at 13:17 UTC. The current generator is template-based; editorial standards apply to all future scripts and human submissions.
+
+## Technical dialogue mandate
+Personify software components, not generic office workers. Let the swarm, pool, queue and verifier dispute actual telemetry in rhythmic dialogue. Distinguish measured failure, observed slowdown and untested root-cause hypothesis. No invented incidents or private implementation details. Retrospectives cite dated public evidence; new findings require approved measurements.
