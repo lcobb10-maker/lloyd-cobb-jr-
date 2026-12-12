@@ -1,6 +1,7 @@
 """High-contrast terminal mastheads; standard library only."""
 import re, unicodedata
 PATTERNS={"queue":("▣","████ ▓▓▓▓ ████"),"sqlite":("🧱","████████ ░ ████"),"swarm":("⚡","██ ██ ██ ██ ██"),"worker":("⚙","████ ▓▓ ████"),"watchman":("🔍","████ ░░ ████"),"renderer":("🎨","▓▓ ████ ▓▓"),"memory":("◆","████ ▣▣ ████")}
+PATTERNS.update({'retinol':('◆','████ ░░ ████'),'retinoid':('◆','████ ░░ ████'),'sunscreen':('☀','████████ ▓▓'),'pilling':('▣','▓▓ ░░ ▓▓'),'niacinamide':('◆','██ ▓▓ ██'),'beauty':('✦','████ ▣ ████')})
 def width(s):
     return sum(0 if unicodedata.combining(c) or unicodedata.category(c) in ("Cf","Mn","Me") else 2 if unicodedata.east_asian_width(c) in ("W","F") else 1 for c in s)
 def banner(title, article):
