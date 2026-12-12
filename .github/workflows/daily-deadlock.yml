@@ -1,0 +1,29 @@
+name: The Daily Deadlock
+on:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-deadlock
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Generate and publish
+        run: |
+          set -eu
+          python3 comics/publish.py
+          git add -- comics/*.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'daily-deadlock[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish daily engineering comic"
+          git pull --rebase origin main
+          git push origin HEAD:main
