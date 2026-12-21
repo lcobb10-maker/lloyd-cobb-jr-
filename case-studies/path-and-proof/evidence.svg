@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-labelledby="title desc">
+<title id="title">Path &amp; Proof: spatial navigation engineering</title>
+<desc id="desc">Three original fictional gallery rooms share a grid for rendering, collision and location. 29 recorded local CPU browser checks passed across desktop mouse, keyboard and emulated mobile touch. Two visual screenshots are separate evidence. No native 3D or production claims.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1715"/><stop offset="1" stop-color="#203d34"/></linearGradient><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#172e28"/><stop offset="1" stop-color="#10221e"/></linearGradient></defs>
+<rect width="1200" height="780" rx="24" fill="url(#bg)"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#edf4ee">
+<text x="46" y="51" fill="#8becc0" font-size="14" font-weight="bold" letter-spacing="2">ENGINEERING EXHIBIT / 02</text>
+<text x="1154" y="51" text-anchor="end" fill="#afc4b6" font-size="14">Synthetic environment · CPU</text>
+<path d="M46 69H1154" stroke="#3c594f"/>
+<text x="46" y="130" font-size="59" font-weight="bold" letter-spacing="-3">Path &amp; Proof.</text>
+<text x="46" y="169" font-size="21" fill="#afc4b6">Shared spatial state. Verified traversal. Specific failure repairs.</text>
+<rect x="46" y="199" width="716" height="318" rx="17" fill="url(#panel)" stroke="#3c594f"/>
+<text x="68" y="232" font-size="14" font-weight="bold" fill="#8becc0" letter-spacing="1">01 / ONE GRID, THREE GALLERIES</text>
+<text x="68" y="261" font-size="17" fill="#afc4b6">Original schematic, not a screenshot</text>
+<g transform="translate(69 280)">
+<rect width="670" height="169" rx="10" fill="#0e1e19" stroke="#49655b"/>
+<rect x="11" y="11" width="208" height="147" rx="5" fill="#234b3c"/><rect x="230" y="11" width="208" height="147" rx="5" fill="#563d33"/><rect x="449" y="11" width="210" height="147" rx="5" fill="#293e59"/>
+<g stroke="#789488" stroke-opacity=".35" stroke-width="1"><path d="M54 11V158M97 11V158M140 11V158M183 11V158M273 11V158M316 11V158M359 11V158M402 11V158M492 11V158M535 11V158M578 11V158M621 11V158M11 47H659M11 121H659"/></g>
+<path d="M224.5 11V66M224.5 105V158M443.5 11V66M443.5 105V158" stroke="#93aa9e" stroke-width="9"/>
+<path d="M71 91H611" stroke="#8becc0" stroke-width="4" stroke-dasharray="9 6" fill="none"/><path d="M602 83L615 91 602 99" stroke="#8becc0" stroke-width="4" fill="none"/>
+<circle cx="71" cy="91" r="8" fill="#ffd29b"/>
+<g fill="#edf4ee" font-size="16" font-weight="bold"><text x="25" y="35">Arrival</text><text x="243" y="35">Workshop</text><text x="461" y="35">Review</text></g>
+<g fill="#8becc0"><path d="M170 67l10 10-10 10-10-10Z"/><path d="M389 67l10 10-10 10-10-10Z"/><path d="M608 67l10 10-10 10-10-10Z"/></g></g>
+<text x="68" y="482" font-size="16" fill="#afc4b6">Render + collision + minimap share the same grid.</text>
+<rect x="780" y="199" width="374" height="318" rx="17" fill="url(#panel)" stroke="#3c594f"/>
+<text x="802" y="232" font-size="14" fill="#8becc0" font-weight="bold" letter-spacing="1">02 / RECORDED QUALIFICATION</text>
+<text x="802" y="314" font-size="78" font-weight="bold" fill="#8becc0">29/29</text>
+<text x="802" y="343" font-size="19" fill="#afc4b6">Local browser checks passed</text>
+<path d="M802 361H1130" stroke="#3c594f"/>
+<text x="802" y="393" font-size="19" font-weight="bold">Desktop</text><text x="1130" y="393" font-size="16" text-anchor="end" fill="#afc4b6">Mouse + keyboard</text>
+<text x="802" y="427" font-size="19" font-weight="bold">Mobile</text><text x="1130" y="427" font-size="16" text-anchor="end" fill="#afc4b6">Emulated touch</text>
+<text x="802" y="467" font-size="16" fill="#afc4b6">No page requests to external URLs.</text>
+<text x="802" y="491" font-size="16" fill="#afc4b6">No runtime exceptions recorded.</text>
+<g>
+<rect x="46" y="535" width="359" height="171" rx="16" fill="url(#panel)" stroke="#3c594f"/>
+<rect x="421" y="535" width="359" height="171" rx="16" fill="url(#panel)" stroke="#3c594f"/>
+<rect x="796" y="535" width="358" height="171" rx="16" fill="url(#panel)" stroke="#3c594f"/>
+<text x="66" y="567" font-size="14" fill="#8becc0" font-weight="bold">03 / SOURCE OF TRUTH</text>
+<text x="66" y="605" font-size="23" font-weight="bold">Room membership</text>
+<text x="66" y="636" font-size="17" fill="#afc4b6">Position crosses an opening.</text><text x="66" y="661" font-size="17" fill="#afc4b6">State updates; minimap follows.</text>
+<text x="441" y="567" font-size="14" fill="#8becc0" font-weight="bold">04 / INTERACTION</text>
+<text x="441" y="605" font-size="23" font-weight="bold">Target selection</text>
+<text x="441" y="636" font-size="17" fill="#afc4b6">View, range and clear ray.</text><text x="441" y="661" font-size="17" fill="#afc4b6">Tested via actual canvas tap.</text>
+<text x="816" y="567" font-size="14" fill="#8becc0" font-weight="bold">05 / FAILURE BEHAVIOR</text>
+<text x="816" y="605" font-size="23" font-weight="bold">Block, then reset</text>
+<text x="816" y="636" font-size="17" fill="#afc4b6">Reject boundary collision.</text><text x="816" y="661" font-size="17" fill="#afc4b6">Reset to known starting state.</text>
+</g><path d="M46 726H1154" stroke="#3c594f"/><text x="46" y="750" font-size="15" fill="#afc4b6">AI-assisted clean-room sample · 2.5D raycast · No real venues, native 3D physics, physical-phone or production claims</text>
+</g></svg>

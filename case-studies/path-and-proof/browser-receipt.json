@@ -1,0 +1,140 @@
+{
+  "scope": "Actual CPU Chrome local-file test; desktop mouse and emulated mobile touch; no actual phone, native physics or production",
+  "checks": [
+    {
+      "name": "desktop exact URL",
+      "pass": true
+    },
+    {
+      "name": "desktop no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "desktop initialized canvas pixels",
+      "pass": true
+    },
+    {
+      "name": "desktop initial room",
+      "pass": true
+    },
+    {
+      "name": "desktop actual inspect signal",
+      "pass": true
+    },
+    {
+      "name": "desktop real canvas selection",
+      "pass": true
+    },
+    {
+      "name": "desktop enters Workshop",
+      "pass": true
+    },
+    {
+      "name": "desktop camera pixels changed",
+      "pass": true
+    },
+    {
+      "name": "desktop actual inspect Form",
+      "pass": true
+    },
+    {
+      "name": "desktop enters Review",
+      "pass": true
+    },
+    {
+      "name": "desktop actual inspect Proof",
+      "pass": true
+    },
+    {
+      "name": "desktop boundary blocks",
+      "pass": true
+    },
+    {
+      "name": "desktop reset",
+      "pass": true
+    },
+    {
+      "name": "desktop keyboard turns",
+      "pass": true
+    },
+    {
+      "name": "mobile exact URL",
+      "pass": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "mobile initialized canvas pixels",
+      "pass": true
+    },
+    {
+      "name": "mobile initial room",
+      "pass": true
+    },
+    {
+      "name": "mobile actual inspect signal",
+      "pass": true
+    },
+    {
+      "name": "mobile real canvas selection",
+      "pass": true
+    },
+    {
+      "name": "mobile enters Workshop",
+      "pass": true
+    },
+    {
+      "name": "mobile camera pixels changed",
+      "pass": true
+    },
+    {
+      "name": "mobile actual inspect Form",
+      "pass": true
+    },
+    {
+      "name": "mobile enters Review",
+      "pass": true
+    },
+    {
+      "name": "mobile actual inspect Proof",
+      "pass": true
+    },
+    {
+      "name": "mobile boundary blocks",
+      "pass": true
+    },
+    {
+      "name": "mobile reset",
+      "pass": true
+    },
+    {
+      "name": "no runtime exception",
+      "pass": true
+    },
+    {
+      "name": "no external page requests",
+      "pass": true
+    }
+  ],
+  "passed": 29,
+  "total": 29,
+  "screenshots": {
+    "desktop": {
+      "sha256": "17733daf324eef3cd66960e9ca2e9ed18333a5af792c5f667eeb84ef9966af47",
+      "width": 1265,
+      "height": 1251,
+      "bytes": 442077
+    },
+    "mobile": {
+      "sha256": "8f879704ac026e841c25366669fb71b5d7b823c798d9b34ae141934ac958a383",
+      "width": 390,
+      "height": 2098,
+      "bytes": 337416
+    }
+  },
+  "source_sha": "3863c9bebf34b0131215059698f252c5c02c1441132ccaeb3b4fa12a06839f20",
+  "navigation_sha": "7d43f73a75b8b964fc18c04cbfb001596bef3df9ff6a7e3bb6769ba1e129643f",
+  "elapsed_ms": 5299.765717
+}
