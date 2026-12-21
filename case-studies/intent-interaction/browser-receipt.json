@@ -1,0 +1,278 @@
+{
+  "scope": "Actual CPU Chrome local-file test, deliberate synthetic baseline vs scoped repair, desktop mouse/keyboard and emulated mobile touch/text input, no physical device or actual production defect",
+  "checks": [
+    {
+      "name": "desktop exact URL",
+      "pass": true
+    },
+    {
+      "name": "desktop no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline reset mode",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline #lights functionality",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline #lights route count",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline #detail functionality",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline #detail route count",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline input focus route count",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline input keyboard route count",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline actual text input",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline title applied",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline final route count",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline explicit route retained",
+      "pass": true
+    },
+    {
+      "name": "desktop baseline focused stage keyboard retained",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed reset mode",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed #lights functionality",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed #lights route count",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed #detail functionality",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed #detail route count",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed input focus route count",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed input keyboard route count",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed actual text input",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed title applied",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed final route count",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed kept Arrival",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed explicit route retained",
+      "pass": true
+    },
+    {
+      "name": "desktop fixed focused stage keyboard retained",
+      "pass": true
+    },
+    {
+      "name": "mobile exact URL",
+      "pass": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline reset mode",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline #lights functionality",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline #lights route count",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline #detail functionality",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline #detail route count",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline input focus route count",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline actual text input",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline title applied",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline final route count",
+      "pass": true
+    },
+    {
+      "name": "mobile baseline explicit route retained",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed reset mode",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed #lights functionality",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed #lights route count",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed #detail functionality",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed #detail route count",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed input focus route count",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed actual text input",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed title applied",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed final route count",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed kept Arrival",
+      "pass": true
+    },
+    {
+      "name": "mobile fixed explicit route retained",
+      "pass": true
+    },
+    {
+      "name": "no runtime exception",
+      "pass": true
+    },
+    {
+      "name": "no external page requests",
+      "pass": true
+    }
+  ],
+  "passed": 52,
+  "total": 52,
+  "observed": [
+    {
+      "device": "desktop",
+      "mode": "baseline",
+      "panel_events_tested": 5,
+      "unintended_route_actions": 5,
+      "panel_changes": 3,
+      "title": "SampleX"
+    },
+    {
+      "device": "desktop",
+      "mode": "fixed",
+      "panel_events_tested": 5,
+      "unintended_route_actions": 0,
+      "panel_changes": 3,
+      "title": "SampleX"
+    },
+    {
+      "device": "mobile",
+      "mode": "baseline",
+      "panel_events_tested": 4,
+      "unintended_route_actions": 4,
+      "panel_changes": 3,
+      "title": "SampleX"
+    },
+    {
+      "device": "mobile",
+      "mode": "fixed",
+      "panel_events_tested": 4,
+      "unintended_route_actions": 0,
+      "panel_changes": 3,
+      "title": "X"
+    }
+  ],
+  "screenshots": {
+    "desktop-baseline": {
+      "sha256": "1d25ddfe826a180b60c0e3c58cea609a7065d66c848161f39a0ef82d988b4429",
+      "width": 1265,
+      "height": 1160,
+      "bytes": 470262
+    },
+    "desktop-fixed": {
+      "sha256": "d49593f8c30905e80691b7df19acb314c2258e84cf3abc3385d4f97c858c9586",
+      "width": 1265,
+      "height": 1160,
+      "bytes": 472173
+    },
+    "mobile-baseline": {
+      "sha256": "2fb4358aeece9f0ab5716f8856bca0e862255ee0accb99c97358a7c8b17c947b",
+      "width": 390,
+      "height": 2001,
+      "bytes": 352826
+    },
+    "mobile-fixed": {
+      "sha256": "4eed3087e0d71160455f95533cd1e4c1e41d549d48a0cf5939a987a52a8ba6d6",
+      "width": 390,
+      "height": 1977,
+      "bytes": 346993
+    }
+  },
+  "source_sha": "6199704d4c75940775161a6ced031cb23fd20d64b8a45909c00e1570a897ac97",
+  "interaction_sha": "73ec3006cc03fe6db35f1d3fde04e4e20048390daec3ea82aa0f6f073797ca85",
+  "elapsed_ms": 6173.199644
+}
