@@ -1,0 +1,15 @@
+test_changed_transform (__main__.TestReuse.test_changed_transform) ... ok
+test_count (__main__.TestReuse.test_count) ... ok
+test_distinct_material_edit (__main__.TestReuse.test_distinct_material_edit) ... ok
+test_empty_gaps (__main__.TestReuse.test_empty_gaps) ... ok
+test_exact_every_center_ray (__main__.TestReuse.test_exact_every_center_ray) ... ok
+test_exact_world_geometry (__main__.TestReuse.test_exact_world_geometry) ... ok
+test_repeat_determinism (__main__.TestReuse.test_repeat_determinism) ... ok
+test_same_ids_materials (__main__.TestReuse.test_same_ids_materials) ... ok
+test_triangle_counts (__main__.TestReuse.test_triangle_counts) ... ok
+test_unique_ids (__main__.TestReuse.test_unique_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.697s
+
+OK
