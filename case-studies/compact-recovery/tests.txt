@@ -1,0 +1,15 @@
+test_deterministic (__main__.RecoveryTests.test_deterministic) ... ok
+test_missing_member (__main__.RecoveryTests.test_missing_member) ... ok
+test_payload_mismatch (__main__.RecoveryTests.test_payload_mismatch) ... ok
+test_removed_asset (__main__.RecoveryTests.test_removed_asset) ... ok
+test_round_trip (__main__.RecoveryTests.test_round_trip) ... ok
+test_stable_target (__main__.RecoveryTests.test_stable_target) ... ok
+test_truncated_archive (__main__.RecoveryTests.test_truncated_archive) ... ok
+test_unexpected_member (__main__.RecoveryTests.test_unexpected_member) ... ok
+test_unmodified_base (__main__.RecoveryTests.test_unmodified_base) ... ok
+test_wrong_base (__main__.RecoveryTests.test_wrong_base) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.480s
+
+OK
