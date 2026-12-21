@@ -1,0 +1,15 @@
+{
+  "tests_passed": 10,
+  "scope": "synthetic assets only; in-memory restore CPU timing, not network or production benchmark",
+  "base_assets": 96,
+  "target_assets": 96,
+  "changed_or_added": 3,
+  "removed": 1,
+  "full_zip_bytes": 1583354,
+  "delta_zip_bytes": 53970,
+  "reduction_pct": 96.59,
+  "restore_runs": 25,
+  "restore_median_ms": 17.939,
+  "restore_p95_ms": 34.19,
+  "target_manifest_sha256": "8b989d2da18999c3aa7a565ac6643c2d3740a19f71324c19ba7fa1aa72e28d18"
+}
