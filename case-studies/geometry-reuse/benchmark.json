@@ -1,0 +1,41 @@
+{
+  "scope": "400 original synthetic translated cubes, same IDs, materials and world geometry; CPU JSON encode and world-geometry materialization only, no network, browser, GPU or render benchmark",
+  "objects": 400,
+  "triangles": 4800,
+  "geometry_templates": {
+    "expanded": 400,
+    "instanced": 1
+  },
+  "representation_bytes": {
+    "expanded": 94519,
+    "instanced": 25525
+  },
+  "byte_reduction_pct": 72.99,
+  "exact_world_sha256": "13db6016a6be0bee033cb889f6e6132c21e179e5d93429f9700e2bdd7cb3c854",
+  "independent_route": "run this exact demo.py on another environment",
+  "center_ray_expected_ids": 400,
+  "gap_ray_expected_misses": 6,
+  "measurements": {
+    "expanded_encode": {
+      "runs": 40,
+      "median_ms": 11.259,
+      "p95_ms": 19.0135
+    },
+    "instanced_encode": {
+      "runs": 40,
+      "median_ms": 1.0847,
+      "p95_ms": 1.3455
+    },
+    "expanded_restore": {
+      "runs": 40,
+      "median_ms": 6.2801,
+      "p95_ms": 10.4791
+    },
+    "instanced_restore": {
+      "runs": 40,
+      "median_ms": 6.0424,
+      "p95_ms": 11.8616
+    }
+  },
+  "test_methods_passed": 10
+}
