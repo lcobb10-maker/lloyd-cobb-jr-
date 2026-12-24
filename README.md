@@ -18,4 +18,6 @@ Each exhibit includes runnable source, the actual measured scope, limitations an
 
 ## Journalism & honors
 
-[Selected published reporting and verified CCMA award — Lloyd Cobb](portfolio/journalism/)
+**Lloyd Cobb — Award-winning sports writer and sports editor.**
+
+My work connects data engineering, systems integration, field deployment and human workflows with reporting and newsroom technology. [Selected published reporting and verified CCMA award](portfolio/journalism/).
