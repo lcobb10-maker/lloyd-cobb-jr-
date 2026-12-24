@@ -15,3 +15,7 @@
 
 Each exhibit includes runnable source, the actual measured scope, limitations and test evidence. The samples use original synthetic fixtures rather than proprietary application code or real customer data; measurements are not production performance claims.
 
+
+## Journalism & honors
+
+[Selected published reporting and verified CCMA award — Lloyd Cobb](portfolio/journalism/)
