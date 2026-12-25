@@ -1,4 +1,4 @@
-# Chun Wu — Engineering in Practice
+# Llou Wyas — Engineering in Practice
 
 > **Build. Measure. Repair. Verify.**  
 > An evolving collection of original, AI-assisted, reproducible engineering exhibits.
