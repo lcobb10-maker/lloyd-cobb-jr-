@@ -1,69 +1,41 @@
-# Llou Wyas — Engineering portfolio
+# Llou Wyas
 
-**Full-stack development · AI systems · AWS Amplify · Python · JavaScript · marketing technology**
+### Full-stack developer · AI systems · design & data
 
-I build small, testable solutions that turn engineering requirements into working interfaces and measurable results. These three public, AI-assisted exhibits show how I approach release failures, spatial interaction and efficient data representation.
+Good software has to make sense to the people using it. That lesson has followed me from enterprise databases to field operations, from newspaper editing to the design of AI-assisted products.
 
-## Start here
+I build systems that turn scattered information into clear decisions. My work spans Python and JavaScript, relational databases, cloud architecture, interactive web experiences and visual communication.
 
-| Project | Engineering challenge | Recorded outcome |
-|---|---|---:|
-| [01 · Recover the build](case-studies/compact-recovery/) | Restore an interrupted delivery without rebuilding every asset | **96.59% smaller** synthetic checkpoint · 10/10 tests |
-| [02 · Path & Proof](case-studies/path-and-proof/) | Keep movement, room state, collision and UI in sync | **29/29** recorded Chrome checks |
-| [03 · One Shape, Many Choices](case-studies/geometry-reuse/) | Reduce repeated data without losing identity or geometry | **72.99% smaller** synthetic JSON · 10/10 tests |
+## Selected work
 
-## See the work
+### 01 — Who gets to say yes?
 
-### 01 / Release engineering
+**Multi-agent orchestration & guardrails**
 
-An incremental checkpoint preserves a pinned baseline and rejects corrupt or mismatched inputs before recovery. The exhibit documents both the recovery mechanism and its failure cases.
+A team of automated workers can move quickly. The more important question is whether the next action is justified. I built a workflow that assigns responsibility, checks permissions and records a decision before anything consequential can happen.
 
-[Case study](case-studies/compact-recovery/) · [Python source](case-studies/compact-recovery/demo.py)
+[Read the case study and run the demonstration →](case-studies/agent-orchestration/)
 
-```bash
-cd case-studies/compact-recovery
-python3 demo.py
-```
+### 02 — Make the discrepancy visible
 
-### 02 / Interactive systems and UI
+**Data verification & reconciliation**
 
-[![Path & Proof — original schematic showing room navigation and verification](case-studies/path-and-proof/evidence.svg)](case-studies/path-and-proof/)
+In California, seventeen field teams gathered records that needed to be checked against county data. I paired field operations with Python and visual inspection to make discrepancies easier to identify and review. That same approach informed my financial-audit and home-buying education work.
 
-One shared spatial state drives the camera, collision, room membership and minimap. The final recorded browser run checks keyboard, mouse and emulated touch interactions.
+[Read the case study →](case-studies/reconciliation-ux/)
 
-[Case study](case-studies/path-and-proof/) · [HTML demo](case-studies/path-and-proof/index.html) · [JavaScript implementation](case-studies/path-and-proof/navigation.js) · [Browser receipt](case-studies/path-and-proof/browser-receipt.json)
+### 03 — Design for the person doing the work
 
-Clone this repository and open the demo locally in a modern browser; it has no build step or external service dependency.
+**Design systems, accessibility & marketing**
 
-### 03 / Data representation and performance
+My journalism and graphic design work shaped how I approach an interface: establish the scene, reveal what matters, and make the next action clear. My technical work includes AWS Amplify architecture, responsive marketing experiences and ITT Build Lab.
 
-[![Original geometry-reuse measurement chart](case-studies/geometry-reuse/evidence.svg)](case-studies/geometry-reuse/)
+[Read the case study →](case-studies/design-systems/)
 
-One geometry template preserves 400 distinct objects, their materials and stable IDs. The result is smaller serialized data while preserving exact reconstructed semantics.
+## More engineering work
 
-[Case study](case-studies/geometry-reuse/) · [Python source](case-studies/geometry-reuse/demo.py) · [Benchmark](case-studies/geometry-reuse/benchmark.json) · [Test log](case-studies/geometry-reuse/tests.txt)
+- [Recover the build](case-studies/compact-recovery/) — reliable interrupted delivery.
+- [Path & Proof](case-studies/path-and-proof/) — spatial navigation and interaction.
+- [One Shape, Many Choices](case-studies/geometry-reuse/) — efficient data representation.
 
-```bash
-cd case-studies/geometry-reuse
-python3 demo.py
-```
-
-## Selected product work
-
-My work also connects engineering to customer-facing design and business operations. These are architecture and staging case summaries, not claims of public production deployment.
-
-| Project | What I designed | Technology and status |
-|---|---|---|
-| **AWS Amplify — web delivery architecture** | A responsive web preview edge that presents interactive experiences while keeping business records, permissions and processing on a separate backend. | AWS Amplify, HTML/CSS, JavaScript, API contracts; architecture prepared, production deployment not claimed. |
-| **Marketing & creative systems** | A customer journey that connects graphic design, a short discovery questionnaire, a visual product reveal and clear calls to request a meeting, event or sponsorship. | Responsive web design, branded collateral, consent-based analytics and customer-request workflows; design and staging work. |
-| **ITT Build Lab — business automation** | A single intake workflow for meeting requests, event booking, hackathon participation and sponsor inquiries, separating preview activity from financial transactions. | Python, SQLite, JavaScript; isolated booking simulation recorded 21 passing checks. No live payments or outbound messages. |
-
-These case summaries explain the business need, design and engineering decisions, and the verified scope. Proprietary source, customer information and internal credentials remain private.
-
-## How to review
-
-- **Start with a problem:** each case explains the requirement and the design decision.
-- **Run the source:** the Python samples use Python 3.10+ and its standard library; the spatial sample uses HTML and JavaScript.
-- **Inspect the evidence:** recorded metrics refer only to the original synthetic fixtures and measured scope. They are not production, GPU, network or physical-device performance claims.
-
-All exhibits use original synthetic data and avoid proprietary application code and real customer data. Independent deployment and production qualification would be separate steps.
+[LinkedIn](https://www.linkedin.com/in/callllou/) · [Email](mailto:6skillz@gmail.com)
