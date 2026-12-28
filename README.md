@@ -38,4 +38,4 @@ My journalism and graphic design work shaped how I approach an interface: establ
 - [Path & Proof](case-studies/path-and-proof/) — spatial navigation and interaction.
 - [One Shape, Many Choices](case-studies/geometry-reuse/) — efficient data representation.
 
-[LinkedIn](https://www.linkedin.com/in/callllou/) · [Email](mailto:6skillz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/callllou/)
