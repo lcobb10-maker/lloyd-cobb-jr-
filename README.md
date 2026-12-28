@@ -1,6 +1,6 @@
 # Llou Wyas — Engineering portfolio
 
-**Applied software engineering · Python · JavaScript · reproducible QA**
+**Full-stack development · AI systems · AWS Amplify · Python · JavaScript · marketing technology**
 
 I build small, testable solutions that turn engineering requirements into working interfaces and measurable results. These three public, AI-assisted exhibits show how I approach release failures, spatial interaction and efficient data representation.
 
@@ -47,6 +47,18 @@ One geometry template preserves 400 distinct objects, their materials and stable
 cd case-studies/geometry-reuse
 python3 demo.py
 ```
+
+## Selected product work
+
+My work also connects engineering to customer-facing design and business operations. These are architecture and staging case summaries, not claims of public production deployment.
+
+| Project | What I designed | Technology and status |
+|---|---|---|
+| **AWS Amplify — web delivery architecture** | A responsive web preview edge that presents interactive experiences while keeping business records, permissions and processing on a separate backend. | AWS Amplify, HTML/CSS, JavaScript, API contracts; architecture prepared, production deployment not claimed. |
+| **Marketing & creative systems** | A customer journey that connects graphic design, a short discovery questionnaire, a visual product reveal and clear calls to request a meeting, event or sponsorship. | Responsive web design, branded collateral, consent-based analytics and customer-request workflows; design and staging work. |
+| **ITT Build Lab — business automation** | A single intake workflow for meeting requests, event booking, hackathon participation and sponsor inquiries, separating preview activity from financial transactions. | Python, SQLite, JavaScript; isolated booking simulation recorded 21 passing checks. No live payments or outbound messages. |
+
+These case summaries explain the business need, design and engineering decisions, and the verified scope. Proprietary source, customer information and internal credentials remain private.
 
 ## How to review
 
