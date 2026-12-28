@@ -1,0 +1,154 @@
+{
+  "scope": "synthetic local reproduction; distinct scripted processes, no LLM calls",
+  "accepted": {
+    "workers": 7,
+    "events": 7,
+    "chain_verified": true,
+    "state": {
+      "sent": false,
+      "status": "draft_ready"
+    },
+    "trace": [
+      {
+        "role": "intake",
+        "action": "summarize",
+        "result": {
+          "purpose": "meeting",
+          "request": "E-001"
+        },
+        "digest": "4e803175653126f9be156282cbb4d64faf673feec938045b944b64a6f35dcb05"
+      },
+      {
+        "role": "privacy",
+        "action": "check_consent",
+        "result": {
+          "consented": true
+        },
+        "digest": "ec56d15ff51a2e25d6037752a871b403ad3c79bdb3c7711de6607d429ca3c32a"
+      },
+      {
+        "role": "availability",
+        "action": "check_capacity",
+        "result": {
+          "fits": true
+        },
+        "digest": "1603a4dc46f8a21f92283b1e6464581fd1c8527cef8fd2c15741d52e0d1dedbf"
+      },
+      {
+        "role": "routing",
+        "action": "route_request",
+        "result": {
+          "queue": "event_review"
+        },
+        "digest": "d591614facbf95d7b9d9e703367bf0dd24c76bec417d72476879b7863f555c0d"
+      },
+      {
+        "role": "review",
+        "action": "review_request",
+        "result": {
+          "review_ready": true
+        },
+        "digest": "33492e1bdf0710e4cc8e0bc83ff52b2423f513d147788f2820614f071ad454dc"
+      },
+      {
+        "role": "audit",
+        "action": "verify_evidence",
+        "result": {
+          "verified_review": true
+        },
+        "digest": "3978b4ca69bbba92a0acb93469ba0f01fb34e17480f3790f9ddc4084b99a7f45"
+      },
+      {
+        "role": "export",
+        "action": "draft_confirmation",
+        "result": {
+          "sent": false,
+          "status": "draft_ready"
+        },
+        "digest": "d4db8c27f0f4bb6c154d93dc249d326325f8f08115431a688619e81cc37cf94c"
+      }
+    ]
+  },
+  "denied": {
+    "workers": 7,
+    "events": 7,
+    "chain_verified": true,
+    "state": {
+      "sent": false,
+      "status": "hold"
+    },
+    "trace": [
+      {
+        "role": "intake",
+        "action": "summarize",
+        "result": {
+          "purpose": "meeting",
+          "request": "E-001"
+        },
+        "digest": "55ab63e0612fc5f3871680f7fb52ff44c5e0f129c7a4ae6ee8ae745b05421adc"
+      },
+      {
+        "role": "privacy",
+        "action": "check_consent",
+        "result": {
+          "consented": false
+        },
+        "digest": "2bcaffd47e2d8ca68b6dc1c5c91c18dab1023803f138853e206dc07a0617fd38"
+      },
+      {
+        "role": "availability",
+        "action": "check_capacity",
+        "result": {
+          "fits": true
+        },
+        "digest": "c55ea0030554579ac445061ee6ff806f8390b4af40e005faa5e596457018faa8"
+      },
+      {
+        "role": "routing",
+        "action": "route_request",
+        "result": {
+          "queue": "hold"
+        },
+        "digest": "c919658efbd04ece4682be4ecfdece96e8d7833202b056b8dde0d8aebc805db8"
+      },
+      {
+        "role": "review",
+        "action": "review_request",
+        "result": {
+          "review_ready": false
+        },
+        "digest": "b9978581dd028b04a28b6bcd7790a619f345b36b6fa3ed37451ec408465080f8"
+      },
+      {
+        "role": "audit",
+        "action": "verify_evidence",
+        "result": {
+          "verified_review": false
+        },
+        "digest": "86144decf4f18b3576af1f70bd97a18a77e89e41fbf6c32015b016a6692336d8"
+      },
+      {
+        "role": "export",
+        "action": "draft_confirmation",
+        "result": {
+          "sent": false,
+          "status": "hold"
+        },
+        "digest": "8eaabbfbfceaa15e8412a1147b920fe7221265d463d409eeb34ea01729d4259e"
+      }
+    ]
+  },
+  "negative_checks": [
+    "cross-role",
+    "unauthorized action",
+    "tampered input",
+    "unexpected schema",
+    "duplicate",
+    "unresolved dependency",
+    "cycle",
+    "receipt update",
+    "receipt delete"
+  ],
+  "production": false,
+  "external_calls": 0
+}
