@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synthetic Optical Surface — Lloyd Cobb</title>
+<style>
+body{margin:0;background:#101923;color:#f1f5f9;font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px}h1{line-height:1.15}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}figure{margin:0;background:#203144;border:1px solid #53677d;border-radius:10px;padding:12px}canvas{width:100%;max-width:320px;height:auto;image-rendering:pixelated;border-radius:4px}label{display:block;margin:12px 0}input{width:100%;max-width:300px}a{color:#a6edda}.notice{background:#25394b;padding:14px;border-radius:8px}
+</style></head><body><main>
+<p>RECREATED PORTFOLIO DEMONSTRATION · SYNTHETIC DATA ONLY</p>
+<h1>Optical surface inspection</h1>
+<p>Move a region across a generated monochrome field and visualize its darkness values. No signatures, document images, upload, classification, matching, or network requests.</p>
+<label for="rx">Region X <input type="range" id="rx" min="0" max="84" value="12"></label>
+<label for="ry">Region Y <input type="range" id="ry" min="0" max="52" value="15"></label>
+<label for="zoom">Pixel zoom <input type="range" id="zoom" min="4" max="24" value="16"></label>
+<section><figure><canvas id="flat" width="320" height="300" aria-label="Zoomed monochrome synthetic region"></canvas><figcaption>Pixel grid</figcaption></figure>
+<figure><canvas id="relief" width="320" height="220" aria-label="Artificial elevation of darkness values"></canvas><figcaption>Darkness visualized as elevation (not physical depth)</figcaption></figure></section>
+<p id="stats" role="status" aria-live="polite"></p>
+<p class="notice">A still RGB image does not measure pen dwell time, pressure or physical ink depth. These would require independent time-resolved capture or appropriate physical sensors. This demonstration does not infer authenticity or identity.</p>
+<script src="synthetic-demo.js"></script></main></body></html>
